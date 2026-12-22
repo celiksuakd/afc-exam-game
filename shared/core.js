@@ -159,7 +159,8 @@ function level(id){
     c.append(el('div',{class:'sh'},el('span',{class:'sec'},x.sec||''),el('span',{class:'sn'},(i+1)+' / '+l.steps.length)));
     if(x.fig)c.append(el('div',{class:'fig',html:x.fig}));
     c.append(el('div',{class:'q',html:x.info||x.q}));if(x.cap&&!r)c.append(el('p',{class:'small muted cap'},x.cap));
-    const whyBox=()=>{const d=el('div',{class:'why',html:(x.calc?'<div class="fblock">'+x.calc+'</div>':'')+(x.why?(x.calc?'<b>Neden böyle?</b> ':'')+x.why:'')});if(x.trap)d.append(el('div',{class:'trap',html:x.trap}));return d};
+    const calc=(x.calc||'').split('<br>').filter(t=>{const p=t.split('=');return !(p.length===2&&p[0].trim()===p[1].trim())}).join('<br>');
+    const whyBox=()=>{const d=el('div',{class:'why',html:(calc?'<div class="fblock">'+calc+'</div>':'')+(x.why?(calc?'<b>Neden böyle?</b> ':'')+x.why:'')});if(x.trap)d.append(el('div',{class:'trap',html:x.trap}));return d};
     const goNext=(auto)=>{s.pos=i+1;upd();if(s.pos>=l.steps.length){if(!s.done||!$('.done-card'))finish();return}
       const nc=stepCard(s.pos);steps.append(nc);if(!auto)nc.scrollIntoView({behavior:'smooth',block:'center'});const f=nc.querySelector('input,.opt');if(f)f.focus({preventScroll:true})};
     if(x.info){
