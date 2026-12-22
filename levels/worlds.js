@@ -1,0 +1,10 @@
+LM.world({id:'fs',title:'1. Finansal tablolar ve oranlar',sub:'Gelir tablosu, bilanço, nakit akışı, ROE/ROI/DSO zincirleri. Sınavın 1. sorusu (5–6 puan)',color:'--w1'});
+LM.world({id:'dcf',title:'2. DCF: FCFF, FCFE ve Enterprise Value',sub:'Serbest nakit akışı, terminal value, equity value. Sınavın 2. sorusu',color:'--w2'});
+LM.world({id:'wacc',title:'3. WACC, CAPM ve beta',sub:'Sermaye maliyeti; DCF ile birlikte 2. soruda çıkar',color:'--w3'});
+LM.world({id:'rv',title:'4. Relative valuation (çarpanlar)',sub:'Karşılaştırılabilir şirket seçimi, EV/EBITDA, P/E. Sınavın 3. sorusu',color:'--w4'});
+LM.world({id:'tp',title:'5. Transfer pricing',sub:'Şirket içi satış fiyatı. Her sınavda 1 soru (2 puan)',color:'--w5'});
+LM.world({id:'cc',title:'6. Corporate costs',sub:'Merkez giderlerinin dağıtımı. Her sınavda 1 soru (2 puan)',color:'--w6'});
+LM.world({id:'bud',title:'7. Budgeting ve financial planning',sub:'Bütçeler, nakit bütçesi, finansman seçenekleri (2 puan)',color:'--w7'});
+LM.world({id:'kpi',title:'8. Göstergeler, raporlama, ESG',sub:'Value driver, KPI, dashboard, sürdürülebilirlik (2–4 puan)',color:'--w8'});
+LM.world({id:'cons',title:'9. Konsolidasyon ve reclassification',sub:'Goodwill, equity method, IFRS 10 (2 puan); Eni ve TotalEnergies vakası',color:'--w9'});
+LM.world({id:'exam',title:'10. Tam sınavlar',sub:'Derlemede olmayan sınavlar ve iki simülasyon, soru soru',color:'--w10'});
